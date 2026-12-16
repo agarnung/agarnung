@@ -1,14 +1,14 @@
-### Alejandro Garnung
+### Alejandro Garnung Menéndez
 
-I'm a **computer vision and AI engineer** working *between industry and research*: I have built **real-time 3D laser metrology** and **high-precision dimensional-inspection** systems, including **point-cloud reconstruction and filtering** for form errors and **surface-defect detection** with 2D cameras and classical plus deep-learning pipelines. 
+I'm a **computer vision and AI engineer** working *between industry and research*: I have built **real-time 3D laser metrology** and **high-precision dimensional-inspection** systems, including **point-cloud reconstruction and filtering** for form errors and **surface-defect detection** with 2D cameras and classical plus deep-learning pipelines.
 
-I work on **industrial and trustworthy AI** — **predictive maintenance** from PLC and OPC-UA signals with unsupervised autoencoders, **conformal prediction** and **edge inference**, **generative and multimodal text/image-to-3D**, **LLM agents** that drive 3D simulators, and **RAG** assistants with tool-calling — as well as **energy optimisation** with **mixed-integer programming** and **time-series forecasting**, and **3D sensing** with depth cameras, LiDAR, robot arms and **3D Gaussian Splatting**. 
+I work on **industrial and trustworthy AI** — **predictive maintenance** from PLC and OPC-UA signals with unsupervised autoencoders, **conformal prediction** and **edge inference**, **generative and multimodal text/image-to-3D**, **LLM agents** that drive 3D simulators, and **RAG** assistants with tool-calling — as well as **energy optimisation** with **mixed-integer programming** and **time-series forecasting**, and **3D sensing** with depth cameras, LiDAR, robot arms and **3D Gaussian Splatting**.
 
-My PhD research focuses on <u>**noise filtering in 3D point clouds**</u> through *PDEs*, *variational methods on graphs*, *fractional calculus* and *graph message passing*, with papers in peer-reviewed journals and preprints; I also teach *deep learning with CUDA* and write about *image processing, PDEs and generative models*. 
+My PhD research focuses on <u>**noise filtering in 3D point clouds**</u> through *PDEs*, *variational methods on graphs*, *fractional calculus* and *graph message passing*, with papers in peer-reviewed journals and preprints; I also teach *deep learning with CUDA* and write about *image processing, PDEs and generative models*.
 
 📍 Based in Gijón, Spain.
 
-### Selected work
+### 🛠️ Selected work
 
 | Project | What it is |
 |---|---|
@@ -18,7 +18,7 @@ My PhD research focuses on <u>**noise filtering in 3D point clouds**</u> through
 | **[3D-scanner-simulator](https://github.com/agarnung/3D-scanner-simulator)** | Laser-triangulation scanner in the browser |
 | **[YOLOFakeImagesDetection](https://github.com/agarnung/YOLOFakeImagesDetection)** | YOLO-based image-manipulation detection |
 
-### Research
+### 📄 Research
 
 | Paper | Venue | Year | Link |
 |---|---|---|---|
