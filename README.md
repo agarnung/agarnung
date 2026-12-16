@@ -1,4 +1,4 @@
-### Alejandro Garnung Menéndez
+## Alejandro Garnung Menéndez
 
 I'm a **computer vision and AI engineer** working *between industry and research*: I have built **real-time 3D laser metrology** and **high-precision dimensional-inspection** systems, including **point-cloud reconstruction and filtering** for form errors and **surface-defect detection** with 2D cameras and classical plus deep-learning pipelines.
 
