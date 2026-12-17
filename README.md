@@ -17,6 +17,8 @@ My PhD research focuses on <u>**noise filtering in 3D point clouds**</u> through
 | **[image-inpainting-app](https://github.com/agarnung/image-inpainting-app)** | Qt/C++ desktop app for image restoration |
 | **[3D-scanner-simulator](https://github.com/agarnung/3D-scanner-simulator)** | Laser-triangulation scanner in the browser |
 | **[YOLOFakeImagesDetection](https://github.com/agarnung/YOLOFakeImagesDetection)** | YOLO-based image-manipulation detection |
+| **[worldLense](https://github.com/agarnung/map-lense)** | Interactive world atlas of faces, places, nature and food |
+| **[hydra-music-recorder](https://github.com/agarnung/hydra-music-recorder)** | Audio-reactive Hydra visuals recorded with music in the browser |
 
 ### 📄 Research
 
