@@ -37,6 +37,6 @@ My PhD research focuses on <u>**noise filtering in 3D point clouds**</u> through
   <a href="mailto:garnungalejandro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://es.linkedin.com/in/agarnung/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/agarnung"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://agarnung.github.io"><img src="https://img.shields.io/badge/Website-4CAF50?style=for-the-badge&logo=firefox&logoColor=white" alt="Website"></a>
+  <a href="https://agarnung.com"><img src="https://img.shields.io/badge/Website-4CAF50?style=for-the-badge&logo=firefox&logoColor=white" alt="Website"></a>
   <a href="https://medium.com/@agarnung"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 </div>
